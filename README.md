@@ -17,7 +17,7 @@ Made with deep gratitude to **Tara Bellafiore** and **Oren** of **Punk Labs**,
 the creators of RocketDock.
 
 ## Requirements
-- Windows 10 / 11 (64-bit) · .NET runtime bundled (~70 MB)
+- Windows 10 / 11 (64-bit) · .NET runtime bundled (~56 MB)
 - Unsigned app — if SmartScreen warns on first launch, click **More info → Run anyway**.
 
 ---
@@ -41,5 +41,5 @@ RocketDock を生んだ **Punk Labs** のお二人、**Tara Bellafiore** さん�
 さんへの感謝を込めて。
 
 ## 動作環境
-- Windows 10 / 11（64bit）／.NET ランタイム同梱（約 70MB）
+- Windows 10 / 11（64bit）／.NET ランタイム同梱（約 56MB）
 - 未署名アプリのため、初回起動時に SmartScreen が出たら「詳細情報 → 実行」。

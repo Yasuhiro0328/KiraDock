@@ -10,7 +10,7 @@ installer from the [**Releases**](../../releases/latest) page.
 
 ## About
 KiraDock sits at the edge of your screen and magnifies icons smoothly as your
-cursor glides across — a modern successor to RocketDock, with live system
+cursor glides across — a modern take on RocketDock, with live system
 widgets, split-screen layouts, clipboard history and much more.
 
 Made with deep gratitude to **Tara Bellafiore** and **Oren** of **Punk Labs**,
